@@ -1,0 +1,58 @@
+:root{
+  --bg:#0f1720;
+  --card:#0b1220;
+  --accent:#22c55e; /* verde */
+  --muted:#94a3b8;
+  --text:#e6eef8;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;}
+body{
+  background: linear-gradient(180deg,#07202a 0%, #08131b 100%);
+  display:flex;align-items:center;justify-content:center;padding:24px;color:var(--text);
+}
+
+.app{
+  width:360px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius:14px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.7);
+  padding:18px;
+  border:1px solid rgba(255,255,255,0.03);
+}
+
+header h1{margin:0;font-size:20px}
+.subtitle{margin:6px 0 14px;color:var(--muted);font-size:13px}
+
+.nuevo{display:flex;gap:8px;margin-bottom:12px}
+.nuevo input{
+  flex:1;padding:10px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);
+  background:transparent;color:var(--text);outline:none;font-size:14px;
+}
+.nuevo button{
+  padding:10px 12px;border-radius:8px;border:none;background:var(--card);color:var(--text);cursor:pointer;
+  box-shadow:inset 0 -2px rgba(0,0,0,0.25);
+}
+#btnAgregar{background:var(--accent);font-weight:600}
+#btnExportar{background:#253341;color:var(--muted);font-size:13px}
+
+.filtros{display:flex;gap:8px;margin-bottom:12px}
+.filtros button{
+  flex:1;padding:8px;border-radius:8px;border:none;background:#071425;color:var(--muted);cursor:pointer;
+}
+.filtros button.activo{background:rgba(34,197,94,0.12);color:var(--accent);font-weight:600}
+
+.lista{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;max-height:360px;overflow:auto}
+.item{
+  display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:linear-gradient(180deg,#05121a,#06202b);
+  border:1px solid rgba(255,255,255,0.02);
+}
+.item .texto{flex:1;color:var(--text);font-size:15px}
+.item .texto.completo{text-decoration:line-through;color:#6b7280}
+.item button{
+  background:transparent;border:none;color:var(--muted);cursor:pointer;padding:6px;border-radius:6px;
+}
+.item button:hover{background:rgba(255,255,255,0.02)}
+
+.info{margin-top:12px;text-align:center;color:var(--muted);font-size:12px}
